@@ -118,9 +118,7 @@
       err_contact: 'Introduce un teléfono o email para poder confirmarte.',
       err_message: 'Cuéntanos qué periódico, revista o consulta necesitas.',
       form_success_prod:
-        '¡Encargo recibido! En Quiosco Plaza Antón Martín revisaremos tu mensaje y te confirmaremos lo antes posible.',
-      form_success_local:
-        '¡Mensaje preparado! En la vista previa local la validación funciona correctamente; una vez publicado en Netlify enviará tu reserva al instante sin salir de esta página.',
+        '¡Consulta enviada! En Quiosco Plaza Antón Martín te responderemos lo antes posible.',
       form_error:
         'No se pudo enviar el formulario en este momento. Por favor, llámanos directamente al 91 868 4752.',
 
@@ -249,9 +247,7 @@
       err_contact: 'Please provide a phone number or email so we can confirm.',
       err_message: 'Tell us which newspaper, magazine, ticket, or question you have.',
       form_success_prod:
-        'Request received! At Quiosco Plaza Antón Martín we will check your message and confirm as soon as possible.',
-      form_success_local:
-        'Request ready! Form validation works in local preview; once published on Netlify, it submits directly right here on this page.',
+        'Your message has been sent. Quiosco Plaza Antón Martín will reply as soon as possible.',
       form_error:
         'Could not send the form right now. Please call us directly on 91 868 4752.',
 
@@ -858,7 +854,7 @@
   }
 
   /**
-   * Validación accesible y envío AJAX (fetch) compatible con Netlify Forms sin salir de la web.
+   * Validación accesible y envío AJAX a FormSubmit sin salir de la web.
    */
   function initReservationForm() {
     const form = document.getElementById('reservation-form');
@@ -866,6 +862,7 @@
 
     const nombreInput = document.getElementById('nombre');
     const contactoInput = document.getElementById('contacto');
+    const motivoInput = document.getElementById('motivo');
     const mensajeInput = document.getElementById('mensaje');
     const submitBtn = document.getElementById('submit-btn');
     const feedbackBox = document.getElementById('form-feedback');
@@ -935,38 +932,30 @@
         return;
       }
 
-      const formData = new FormData(form);
-      const isLocalPreview =
-        window.location.protocol === 'file:' ||
-        window.location.hostname === 'localhost' ||
-        window.location.hostname === '127.0.0.1';
-
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.textContent = t.form_sending;
       }
 
-      if (isLocalPreview) {
-        setTimeout(() => {
-          showFeedback('success', 'form_success_local');
-          form.reset();
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.textContent = (TRANSLATIONS[currentLang] || TRANSLATIONS.es).form_submit;
-          }
-        }, 250);
-        return;
-      }
-
       try {
-        const response = await fetch('/', {
+        const response = await fetch('https://formsubmit.co/ajax/seve54dasilva@gmail.com', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(formData).toString()
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify({
+            nombre: nombreInput.value.trim(),
+            contacto: contactoInput.value.trim(),
+            servicio: motivoInput.value,
+            mensaje: mensajeInput.value.trim(),
+            _subject: 'Nueva reserva o consulta - Quiosco Plaza Antón Martín',
+            _template: 'table'
+          })
         });
 
         if (!response.ok) {
-          throw new Error('Netlify form submission error');
+          throw new Error('FormSubmit submission error');
         }
 
         showFeedback('success', 'form_success_prod');
