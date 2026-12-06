@@ -14,7 +14,7 @@
       skip_link: 'Saltar al contenido principal',
       brand_sub: 'Centro · 28012 Madrid',
       nav_services: 'Qué ofrecemos',
-      nav_story: 'En prensa',
+      nav_story: 'Mi quiosco',
       nav_reservations: 'Reservas',
       nav_location: 'Ubicación',
       nav_call: 'Llamar: 91 868 4752',
@@ -27,6 +27,7 @@
         'Prensa nacional e internacional, revistas, recarga de abonos, Madrid City Tour, excursiones a Toledo y Segovia y recuerdos de Madrid justo a la salida del Metro.',
       hero_cta_primary: 'Reservar prensa o revista',
       hero_cta_secondary: 'Cómo llegar',
+      hero_cta_about: 'Sobre el quiosco',
       hero_hours_label: 'Horario amplio',
       hero_hours_value: 'L–S 08:00–19:00 · D 08:00–15:00',
       hero_phone_label: 'Encargos directos',
@@ -40,22 +41,22 @@
       card1_title: 'Prensa y Revistas',
       card1_text:
         'Periódicos nacionales, prensa internacional y revistas especializadas. <strong>Los ejemplares vuelan</strong>: llámanos o escríbenos para reservar el tuyo y te lo guardamos sin compromiso.',
-      card1_link: 'Reservar ejemplar',
+      card1_link: 'Ver prensa y revistas',
 
-      card2_title: 'Transporte, City Tour y Excursiones',
+      card2_title: 'Tours y Excursiones',
       card2_text:
-        'Recarga de abonos transporte y tarjeta Multi junto al Metro, además de <strong>venta oficial de billetes para Madrid City Tour y excursiones organizadas a Toledo, Segovia y alrededores</strong>.',
-      card2_link: 'Consultar billetes y rutas',
+        'Billetes para bus turístico Hop-On Hop-Off, acceso preferente al <strong>Tour Bernabéu</strong> y excursiones de día completo desde <strong>Madrid</strong> a <strong>Toledo</strong>, <strong>Segovia</strong>, <strong>Ávila</strong>, <strong>El Escorial</strong>, <strong>Aranjuez</strong> y <strong>Chinchón</strong>.',
+      card2_link: 'Ver tours y excursiones',
 
-      card3_title: 'Recuerdos de Madrid',
+      card3_title: 'Souvenirs y Bebidas Frías',
       card3_text:
-        'Selección cuidada de postales bonitas e imanes de Madrid con el encanto de los barrios clásicos, ideales para llevarte un recuerdo especial o enviar a casa.',
-      card3_link: 'Visítanos en la plaza',
+        'Imanes y recuerdos típicos de Madrid, además de agua fría y refrescos para llevar mientras paseas por el centro.',
+      card3_link: 'Ver recuerdos y bebidas',
 
-      card4_title: 'Bebidas y Lotería',
+      card4_title: 'Recargas, Pagos y Trámites',
       card4_text:
-        'Agua bien fría y refrescos para el camino mientras paseas por el centro, junto a venta de <strong>Lotería de Navidad</strong> y tus sorteos favoritos.',
-      card4_link: 'Consultar Lotería',
+        '<strong>Recarga el Abono Transporte y consigue billetes de Metro y Cercanías Madrid.</strong> También puedes usar el terminal para telefonía, tarjetas prepago y otros trámites digitales.',
+      card4_link: 'Ver recargas y trámites',
 
       banner_eyebrow: 'Servicio de reserva personalizada',
       banner_text:
@@ -63,18 +64,12 @@
       banner_call: 'Llamar: 91 868 4752',
       banner_online: 'Dejar encargo online',
 
-      press_eyebrow: 'En prensa · Nuestra historia',
-      press_title: 'Severina y el espíritu del quiosco de barrio',
-      press_quote_text:
-        '“Hay algunos clientes que ya son familia. Nos queremos mucho. Hay un trato maravilloso y eso hace muy amena la tarea. Intentaré que el papel siga.”',
-      press_quote_author:
-        '— Severina Alves Da Silva, quiosquera en Plaza de Antón Martín (Artículo 14, junio de 2026).',
-      press_story:
-        'Durante siete años al frente del quiosco, Severina ha mantenido viva la tradición del trato cercano en el corazón de Madrid: atendiendo con nombre propio a los vecinos de toda la vida y guiando cada día a viajeros de todo el mundo con su periódico, su abono transporte, un recuerdo o su excursión por la ciudad.',
-      press_art14_title: "Severina Alves, quiosquera: 'Hay clientes que ya son familia'",
-      press_20m_title: 'Los quioscos de prensa se reinventan para no cerrar',
-      press_read_more: 'Leer reportaje completo <span aria-hidden="true">↗</span>',
-      press_photo_caption: 'El quiosco en plena Plaza de Antón Martín, punto de encuentro diario del barrio.',
+      kiosk_story_eyebrow: 'Mi quiosco',
+      kiosk_story_title: '¿Quién lleva este quiosco?',
+      kiosk_story_p1: 'Soy Severina y cada día abro este quiosco en la Plaza de Antón Martín. Hay clientes que ya son familia. Me encanta saludar a los vecinos de toda la vida y atenderlos con la cercanía de siempre.',
+      kiosk_story_p2: 'También disfruto ayudando a quienes visitan Madrid: les echo una mano para orientarse, encontrar lo que necesitan o descubrir la ciudad.',
+      kiosk_story_cta: 'Conoce mi historia',
+      kiosk_photo_caption: 'Mi quiosco en la Plaza de Antón Martín, cada día junto a los vecinos y quienes visitan Madrid.',
 
       contact_eyebrow: 'Encuéntranos y reserva',
       contact_title: 'Horario, Ubicación y Contacto',
@@ -89,8 +84,16 @@
       info_direct_heading: 'Contacto directo',
       info_phone_label: 'Teléfono fijo:',
       info_email_label: 'Correo electrónico:',
-      map_title: 'Mapa de ubicación',
-      map_external: 'Abrir en Google Maps <span aria-hidden="true">↗</span>',
+      map_title: 'Cómo llegar',
+      directions_title: 'Metro Antón Martín · Línea 1',
+      directions_text: 'Estamos en la Plaza de Antón Martín, a pie de calle junto a la salida del Metro.',
+
+      detail_close: 'Cerrar',
+      detail_back: 'Volver a la página',
+      detail_contact: 'Consultar este servicio',
+      detail_services_heading: 'Servicios y productos',
+      detail_gallery_heading: 'Galería de fotos · Toca para ampliar',
+      detail_english_heading: 'English summary',
 
       form_title: 'Reserva tu ejemplar o escríbenos',
       form_intro:
@@ -102,7 +105,7 @@
       form_reason_label: 'Motivo',
       opt_press: 'Reservar periódico / revista',
       opt_tours: 'Madrid City Tour y excursiones (Toledo, Segovia...)',
-      opt_lottery: 'Lotería de Navidad',
+      opt_lottery: 'Lotería',
       opt_general: 'Consulta general',
       form_message_label: 'Mensaje',
       form_message_placeholder: 'Ej: Guárdame el periódico de mañana o la revista...',
@@ -142,7 +145,7 @@
       skip_link: 'Skip to main content',
       brand_sub: 'City Centre · 28012 Madrid',
       nav_services: 'What we offer',
-      nav_story: 'In the press',
+      nav_story: 'My kiosk',
       nav_reservations: 'Reservations',
       nav_location: 'Location',
       nav_call: 'Call: 91 868 4752',
@@ -155,6 +158,7 @@
         'Spanish and international press, magazines, transit card top-ups, Madrid City Tour, day trips to Toledo and Segovia, and Madrid souvenirs right outside the Metro exit.',
       hero_cta_primary: 'Reserve a newspaper or magazine',
       hero_cta_secondary: 'How to get here',
+      hero_cta_about: 'About the kiosk',
       hero_hours_label: 'Opening hours',
       hero_hours_value: 'Mon–Sat 08:00–19:00 · Sun 08:00–15:00',
       hero_phone_label: 'Direct orders',
@@ -168,22 +172,22 @@
       card1_title: 'Press & Magazines',
       card1_text:
         'National newspapers, international press, and specialist magazines. <strong>Copies sell out fast</strong>: call or message us in advance and we will gladly set yours aside.',
-      card1_link: 'Reserve a copy',
+      card1_link: 'View press & magazines',
 
-      card2_title: 'Transit, City Tour & Day Trips',
+      card2_title: 'Tours & Day Trips',
       card2_text:
-        'Madrid Metro transit pass & Multi card top-ups right next to the station, plus <strong>official tickets for Madrid City Tour and guided excursions to Toledo, Segovia, and surroundings</strong>.',
-      card2_link: 'Ask about tickets & tours',
+        'Tickets for Hop-On Hop-Off sightseeing buses, priority entry to the <strong>Bernabéu Tour</strong>, and full-day trips from <strong>Madrid</strong> to <strong>Toledo</strong>, <strong>Segovia</strong>, <strong>Ávila</strong>, <strong>El Escorial</strong>, <strong>Aranjuez</strong>, and <strong>Chinchón</strong>.',
+      card2_link: 'View tours & day trips',
 
-      card3_title: 'Madrid Souvenirs',
+      card3_title: 'Souvenirs & Cold Drinks',
       card3_text:
-        'A curated selection of Madrid postcards and magnets celebrating the charm of its historic streets—ideal for a special keepsake or sending home.',
-      card3_link: 'Visit us on the square',
+        'Madrid magnets and keepsakes, plus chilled water and soft drinks to take with you as you explore the city centre.',
+      card3_link: 'View souvenirs & drinks',
 
-      card4_title: 'Cold Drinks & Lottery',
+      card4_title: 'Top-ups, Payments & Services',
       card4_text:
-        'Chilled water and cold drinks for your walk through central Madrid, alongside official <strong>Christmas Lottery</strong> tickets and regular draws.',
-      card4_link: 'Ask about Lottery',
+        '<strong>Top up your Madrid Transport Pass and get Metro and Cercanías tickets here.</strong> The terminal also handles phone top-ups, prepaid cards and other digital services.',
+      card4_link: 'View top-ups & services',
 
       banner_eyebrow: 'Personalised reservation service',
       banner_text:
@@ -191,18 +195,12 @@
       banner_call: 'Call: 91 868 4752',
       banner_online: 'Leave an online request',
 
-      press_eyebrow: 'In the press · Our story',
-      press_title: 'Severina and the spirit of the neighbourhood newsstand',
-      press_quote_text:
-        '“Some customers already feel like family. We care deeply for one another. There is such warmth in how we treat each other, and that makes the work a joy. I will try to keep print alive.”',
-      press_quote_author:
-        '— Severina Alves Da Silva, newsstand keeper at Plaza de Antón Martín (Artículo 14, June 2026).',
-      press_story:
-        'Over seven years running the kiosk, Severina has kept the warmth of a traditional Madrid corner alive—greeting lifelong neighbours by name and welcoming travellers from all over the world with their daily paper, transit card, a keepsake, or tickets to explore the city.',
-      press_art14_title: "Severina Alves, newsstand keeper: 'Some customers are family'",
-      press_20m_title: 'Press kiosks reinvent themselves to stay open',
-      press_read_more: 'Read full article <span aria-hidden="true">↗</span>',
-      press_photo_caption: 'The kiosk in Plaza de Antón Martín, a daily meeting point for locals and visitors.',
+      kiosk_story_eyebrow: 'My kiosk',
+      kiosk_story_title: 'Who runs this kiosk?',
+      kiosk_story_p1: 'I’m Severina, and I open this kiosk in Plaza de Antón Martín every day. Some customers are already like family. I love greeting longtime neighbours and serving them with the same friendly care.',
+      kiosk_story_p2: 'I also enjoy helping people visiting Madrid: I can help you find your way, find what you need, or discover the city.',
+      kiosk_story_cta: 'Read my story',
+      kiosk_photo_caption: 'My kiosk in Plaza de Antón Martín, here each day for our neighbours and Madrid visitors.',
 
       contact_eyebrow: 'Find us & reserve',
       contact_title: 'Hours, Location & Contact',
@@ -217,8 +215,16 @@
       info_direct_heading: 'Direct contact',
       info_phone_label: 'Landline:',
       info_email_label: 'Email:',
-      map_title: 'Location map',
-      map_external: 'Open in Google Maps <span aria-hidden="true">↗</span>',
+      map_title: 'How to get here',
+      directions_title: 'Antón Martín Metro · Line 1',
+      directions_text: 'We are in Plaza de Antón Martín, at street level next to the Metro exit.',
+
+      detail_close: 'Close',
+      detail_back: 'Back to the page',
+      detail_contact: 'Ask about this service',
+      detail_services_heading: 'Services & products',
+      detail_gallery_heading: 'Photo gallery · Tap to enlarge',
+      detail_english_heading: 'English summary',
 
       form_title: 'Reserve your copy or write to us',
       form_intro:
@@ -230,7 +236,7 @@
       form_reason_label: 'Subject',
       opt_press: 'Reserve a newspaper / magazine',
       opt_tours: 'Madrid City Tour & day trips (Toledo, Segovia...)',
-      opt_lottery: 'Christmas Lottery',
+      opt_lottery: 'Lottery',
       opt_general: 'General enquiry',
       form_message_label: 'Message',
       form_message_placeholder: 'e.g. Please hold tomorrow’s paper or this magazine...',
@@ -266,14 +272,143 @@
     }
   };
 
+  const SERVICE_DETAILS = {
+    tours: {
+      title: 'Tours y Excursiones',
+      titleEn: 'Tours & Day Trips',
+      description: 'En el propio quiosco puedes comprar billetes para descubrir Madrid y sus alrededores. Hay opciones de bus turístico Hop-On Hop-Off de 24 y 48 horas —Turibus, City Sightseeing desde 33 € y Madrid City Tour—, entradas con acceso preferente y sin colas al Tour Bernabéu, y excursiones organizadas de día completo con BigBus a Toledo, Segovia, Ávila, El Escorial, Aranjuez y Chinchón.',
+      descriptionEn: 'Buy tickets at the kiosk to discover Madrid and its surroundings: 24- and 48-hour Hop-On Hop-Off buses, priority entry to the Bernabéu Tour, and BigBus full-day trips to Toledo, Segovia, Ávila, El Escorial, Aranjuez and Chinchón.',
+      english: 'Buy sightseeing bus tickets, priority entry to the Bernabéu Tour and BigBus full-day trips from Madrid to Toledo, Segovia, Ávila, El Escorial, Aranjuez and Chinchón directly at the kiosk.',
+      emphasisTerms: ['Tour Bernabéu', 'Bernabéu Tour', 'Madrid', 'Toledo', 'Segovia', 'Ávila', 'El Escorial', 'Aranjuez', 'Chinchón'],
+      services: [
+        'Billetes Hop-On Hop-Off de 24 h y 48 h: Turibus, City Sightseeing desde 33 € y Madrid City Tour.',
+        'Entradas con acceso preferente y sin colas al Tour Bernabéu.',
+        'Excursiones de día completo con BigBus a Toledo, Segovia, Ávila, El Escorial, Aranjuez y Chinchón.',
+        'Venta y atención directa en el quiosco.'
+      ],
+      servicesEn: [
+        '24- and 48-hour Hop-On Hop-Off tickets: Turibus, City Sightseeing from €33 and Madrid City Tour.',
+        'Priority, skip-the-line entry to the Bernabéu Tour.',
+        'Full-day BigBus trips to Toledo, Segovia, Ávila, El Escorial, Aranjuez and Chinchón.',
+        'Tickets and personal assistance at the kiosk.'
+      ],
+      images: [
+        { src: 'img/tours-tickets.jpg', alt: 'Billetes y propuestas de tours y excursiones disponibles en el quiosco' },
+        { src: 'img/madrid-city-tour.jpg', alt: 'Información de Madrid City Tour y actividades por Madrid' },
+        { src: 'img/bigbus-excursiones.jpg', alt: 'Excursiones de BigBus desde Madrid' }
+      ]
+    },
+    payments: {
+      title: 'Recargas, Pagos y Trámites',
+      highlight: 'Recarga aquí el Abono Transporte de Madrid y consigue billetes de Metro y Cercanías.',
+      highlightEn: 'Top up your Madrid Transport Pass and get Metro and Cercanías tickets here.',
+      description: 'Además, el terminal multiservicio permite hacer operaciones al instante: recargar teléfonos nacionales e internacionales, comprar tarjetas prepago y dinero electrónico, obtener pines digitales y acceder a otros servicios y trámites.',
+      descriptionEn: 'The instant service terminal also handles domestic and international phone top-ups, prepaid cards, digital PINs and other services.',
+      english: 'The instant service terminal also offers domestic and international phone top-ups, prepaid and e-money products, digital PINs and other services.',
+      services: [
+        'Recarga del Abono Transporte de Madrid y billetes de Metro y Cercanías.',
+        'Recargas de telefonía nacional e internacional.',
+        'Tarjetas prepago y dinero electrónico: Paysafecard, Aircash Abon, MoneyToPay y Neosurf.',
+        'Pines digitales.',
+        'Servicios Topii y Taquilla Mediaset.',
+        'Obtención de la etiqueta medioambiental de la DGT.'
+      ],
+      servicesEn: [
+        'Top up your Madrid Transport Pass and buy Metro and Cercanías tickets.',
+        'Domestic and international mobile top-ups.',
+        'Prepaid cards and e-money: Paysafecard, Aircash Abon, MoneyToPay and Neosurf.',
+        'Digital PINs.',
+        'Topii and Taquilla Mediaset services.',
+        'Get the DGT environmental badge.'
+      ],
+      images: [
+        { src: 'img/abono-transporte-madrid.png', alt: 'Tarjeta Transporte Público de Madrid y recarga de abono para Metro y Cercanías' },
+        { src: 'img/terminal-servicios.jpg', alt: 'Terminal multiservicio disponible en el quiosco' },
+        { src: 'img/terminal-prepago.jpg', alt: 'Opciones de tarjetas prepago y dinero electrónico' },
+        { src: 'img/terminal-recargas.jpg', alt: 'Servicios de recargas disponibles en el terminal' },
+        { src: 'img/terminal-tarjetas.jpg', alt: 'Servicios y tarjetas disponibles en el terminal' }
+      ]
+    },
+    press: {
+      title: 'Prensa y Revistas',
+      description: 'El quiosco ofrece prensa diaria para vecinos y visitantes, con títulos nacionales e internacionales. También encontrarás revistas de actualidad y publicaciones especializadas, pasatiempos, cómics, coleccionables infantiles y sobres o álbumes de cromos. Si buscas un ejemplar concreto, puedes pedir que te lo reservemos.',
+      english: 'Find daily Spanish and international newspapers, current-affairs and specialist magazines, puzzles, comics, children’s collections and sticker albums.',
+      services: [
+        'Prensa diaria nacional e internacional.',
+        'Revistas de actualidad y revistas especializadas.',
+        'Pasatiempos, cómics y coleccionables infantiles.',
+        'Sobres y álbumes de cromos.',
+        'Reserva de periódicos y revistas por teléfono o mediante el formulario.'
+      ],
+      images: [
+        { src: 'img/revistas-1.jpg', alt: 'Selección de revistas disponibles en el quiosco' },
+        { src: 'img/revistas-2.jpg', alt: 'Revistas y publicaciones de actualidad' },
+        { src: 'img/prensa-imanes.jpg', alt: 'Prensa, publicaciones y pequeños recuerdos de Madrid' }
+      ]
+    },
+    souvenirs: {
+      title: 'Souvenirs y Bebidas Frías',
+      description: 'Llévate un recuerdo de Madrid o haz una pausa refrescante mientras recorres el centro. La selección reúne imanes de Madrid, postales, pulseras, llaveros, abanicos y recuerdos típicos; también hay una nevera con agua fría y refrescos para llevar.',
+      english: 'Pick up Madrid magnets, postcards, bracelets, keyrings, fans and local keepsakes, plus chilled bottled water and soft drinks to go.',
+      services: [
+        'Imanes de Madrid y postales.',
+        'Pulseras, llaveros, abanicos y recuerdos típicos.',
+        'Agua fría en botella y refrescos para llevar.'
+      ],
+      images: [
+        { src: 'img/bebidas-souvenirs.jpg', alt: 'Bebidas frías y recuerdos de Madrid' },
+        { src: 'img/prensa-imanes.jpg', alt: 'Imanes y pequeños recuerdos de Madrid' },
+        { src: 'img/quiosco-principal.jpg', alt: 'Quiosco Plaza Antón Martín con sus productos y bebidas' }
+      ]
+    },
+    kiosk: {
+      title: 'Portada / Sobre el Quiosco',
+      description: 'En plena Plaza de Antón Martín, junto a la salida del Metro de la Línea 1, este quiosco de barrio atiende a vecinos y viajeros en el corazón de Madrid. Durante siete años al frente, Severina ha mantenido vivo el trato cercano: conoce a sus clientes habituales y ayuda cada día a quienes llegan buscando prensa, servicios para el viaje o un recuerdo de la ciudad.',
+      english: 'A friendly neighbourhood newsstand in Plaza de Antón Martín, beside the Line 1 Metro exit, serving locals and visitors in central Madrid.',
+      services: [
+        'Atención cercana para vecinos y visitantes.',
+        'Prensa, revistas, productos y servicios para el día a día.',
+        'Información y billetes para conocer Madrid y sus alrededores.',
+        'Recuerdos y bebidas frías junto a la salida del Metro.',
+        'Lotería y sorteos de temporada en el quiosco.'
+      ],
+      images: [
+        { src: 'img/quiosco-plaza.jpg', alt: 'Quiosco Plaza Antón Martín en su plaza' },
+        { src: 'img/quiosco-principal.jpg', alt: 'Vista principal del Quiosco Plaza Antón Martín' },
+        { src: 'img/quiosco-plaza-2.jpg', alt: 'Otra vista del quiosco y la plaza madrileña' }
+      ]
+    },
+    owner: {
+      title: '¿Quién lleva este quiosco?',
+      titleEn: 'Who runs this kiosk?',
+      paragraphs: [
+        'Soy Severina y cada día abro este quiosco en la Plaza de Antón Martín. Hay clientes que ya son familia. Me encanta saludar a los vecinos de toda la vida y atenderlos con la cercanía de siempre.',
+        'También disfruto ayudando a quienes visitan Madrid: les echo una mano para orientarse, encontrar lo que necesitan o descubrir la ciudad.'
+      ],
+      paragraphsEn: [
+        'I’m Severina, and I open this kiosk in Plaza de Antón Martín every day. Some customers are already like family. I love greeting longtime neighbours and serving them with the same friendly care.',
+        'I also enjoy helping people visiting Madrid: I can help you find your way, find what you need, or discover the city.'
+      ],
+      english: 'I’m Severina. I open the kiosk each day, welcome our longtime neighbours—some of whom feel like family—and help Madrid visitors find their way and what they need.',
+      services: ['Prensa y revistas, recarga de abono transporte, billetes turísticos, recuerdos y bebidas frías.'],
+      servicesEn: ['Newspapers and magazines, transport-pass top-ups, sightseeing tickets, souvenirs and cold drinks.'],
+      interview: {
+        href: 'https://www.articulo14.es/economia/severina-alves-quiosquera-hay-clientes-que-ya-son-familia-20260601.html',
+        label: 'Leer la entrevista completa en Artículo 14',
+        labelEn: 'Read the full interview in Artículo 14'
+      },
+      images: [
+        { src: 'img/quiosco-principal.jpg', alt: 'Vista frontal del quiosco de Severina, sin personas en primer plano' }
+      ]
+    }
+  };
+
   const HTML_I18N_KEYS = new Set([
     'card1_text',
     'card2_text',
     'card4_text',
     'banner_text',
-    'press_read_more',
     'info_address',
-    'map_external',
     'form_note',
     'footer_address',
     'footer_hours_text'
@@ -285,6 +420,7 @@
     initLanguageSwitcher();
     initKioskStatus();
     initCardPreselect();
+    initDetailViews();
     initReservationForm();
     initCurrentYear();
   });
@@ -324,7 +460,7 @@
       setMenuState(!isExpanded);
     });
 
-    nav.querySelectorAll('a').forEach((link) => {
+    nav.querySelectorAll('a, button').forEach((link) => {
       link.addEventListener('click', () => {
         if (window.innerWidth < DESKTOP_BREAKPOINT) {
           setMenuState(false);
@@ -510,6 +646,214 @@
           selectMotivo.value = value;
         }
       });
+    });
+  }
+
+  /**
+   * Abre vistas de detalle accesibles y galería ampliable para las fotos.
+   */
+  function initDetailViews() {
+    const detailDialog = document.getElementById('detail-dialog');
+    const detailTitle = document.getElementById('detail-title');
+    const detailContent = document.getElementById('detail-content');
+    const detailShell = detailDialog?.querySelector('.detail-shell');
+    const closeDetailBtn = document.getElementById('detail-close');
+    const backBtn = document.getElementById('detail-back');
+    const detailContact = document.getElementById('detail-contact');
+    const imageDialog = document.getElementById('image-dialog');
+    const imageCloseBtn = document.getElementById('image-close');
+    const lightboxImage = document.getElementById('lightbox-image');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    if (!detailDialog || !detailTitle || !detailContent || !imageDialog || !lightboxImage) return;
+
+    let activeTrigger = null;
+
+    const appendEmphasizedText = (element, text, terms = []) => {
+      if (!terms.length) {
+        element.textContent = text;
+        return;
+      }
+
+      const sortedTerms = terms.slice().sort((a, b) => b.length - a.length);
+      const pattern = new RegExp(`(${sortedTerms.join('|')})`, 'gi');
+      let cursor = 0;
+
+      for (const match of text.matchAll(pattern)) {
+        element.append(document.createTextNode(text.slice(cursor, match.index)));
+        const strong = document.createElement('strong');
+        strong.textContent = match[0];
+        element.append(strong);
+        cursor = match.index + match[0].length;
+      }
+
+      element.append(document.createTextNode(text.slice(cursor)));
+    };
+
+    const syncScrollLock = () => {
+      document.body.classList.toggle('has-open-dialog', detailDialog.open || imageDialog.open);
+    };
+
+    const openImage = (src, alt) => {
+      lightboxImage.src = src;
+      lightboxImage.alt = alt;
+      if (lightboxCaption) lightboxCaption.textContent = alt;
+      imageDialog.showModal();
+      syncScrollLock();
+    };
+
+    const renderDetail = (detail) => {
+      const t = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
+      detailContent.replaceChildren();
+
+      const columns = document.createElement('div');
+      columns.className = 'detail-columns';
+
+      const story = document.createElement('div');
+      story.className = 'detail-story';
+      if (detail.highlight) {
+        const highlight = document.createElement('p');
+        highlight.className = 'detail-highlight';
+        appendEmphasizedText(
+          highlight,
+          currentLang === 'en' && detail.highlightEn ? detail.highlightEn : detail.highlight,
+          detail.emphasisTerms
+        );
+        story.append(highlight);
+      }
+      let paragraphs = detail.paragraphs || [detail.description];
+      if (currentLang === 'en') {
+        if (detail.paragraphsEn) paragraphs = detail.paragraphsEn;
+        else if (detail.descriptionEn) paragraphs = [detail.descriptionEn];
+      }
+      paragraphs.forEach((paragraph) => {
+        const description = document.createElement('p');
+        description.className = 'detail-description';
+        appendEmphasizedText(description, paragraph, detail.emphasisTerms);
+        story.append(description);
+      });
+      if (detail.interview) {
+        const interviewLink = document.createElement('a');
+        interviewLink.className = 'btn btn-primary detail-interview-link';
+        interviewLink.href = detail.interview.href;
+        interviewLink.target = '_blank';
+        interviewLink.rel = 'noopener noreferrer';
+        interviewLink.textContent = currentLang === 'en' ? detail.interview.labelEn : detail.interview.label;
+        story.append(interviewLink);
+      }
+      columns.append(story);
+
+      const englishSummary = document.createElement('aside');
+      englishSummary.className = 'english-summary';
+      const englishHeading = document.createElement('h3');
+      englishHeading.textContent = t.detail_english_heading;
+      const englishText = document.createElement('p');
+      englishText.lang = 'en';
+      appendEmphasizedText(englishText, detail.english, detail.emphasisTerms);
+      englishSummary.append(englishHeading, englishText);
+      if (!(currentLang === 'en' && (detail.paragraphsEn || detail.descriptionEn))) {
+        columns.append(englishSummary);
+      }
+      detailContent.append(columns);
+
+      const services = document.createElement('section');
+      services.className = 'detail-services';
+      const servicesHeading = document.createElement('h3');
+      servicesHeading.textContent = t.detail_services_heading;
+      const serviceList = document.createElement('ul');
+      serviceList.className = 'detail-service-list';
+      const servicesList = currentLang === 'en' && detail.servicesEn ? detail.servicesEn : detail.services;
+      servicesList.forEach((service) => {
+        const item = document.createElement('li');
+        appendEmphasizedText(item, service, detail.emphasisTerms);
+        serviceList.append(item);
+      });
+      services.append(servicesHeading, serviceList);
+      detailContent.append(services);
+
+      const gallery = document.createElement('section');
+      gallery.className = 'detail-gallery';
+      const galleryHeading = document.createElement('h3');
+      galleryHeading.textContent = t.detail_gallery_heading;
+      const galleryGrid = document.createElement('div');
+      galleryGrid.className = 'gallery-grid';
+      const titleText = currentLang === 'en' && detail.titleEn ? detail.titleEn : detail.title;
+      galleryGrid.setAttribute('aria-label', `${t.detail_gallery_heading}: ${titleText}`);
+
+      detail.images.forEach(({ src, alt }) => {
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'gallery-item';
+        item.setAttribute('aria-label', currentLang === 'en' ? `Enlarge photo: ${alt}` : `Ampliar foto: ${alt}`);
+
+        const image = document.createElement('img');
+        image.src = src;
+        image.alt = alt;
+        image.loading = 'lazy';
+        item.append(image);
+        item.addEventListener('click', () => openImage(src, alt));
+        galleryGrid.append(item);
+      });
+
+      gallery.append(galleryHeading, galleryGrid);
+      detailContent.append(gallery);
+    };
+
+    document.querySelectorAll('[data-detail-open]').forEach((trigger) => {
+      trigger.addEventListener('click', (event) => {
+        event.preventDefault();
+        const detail = SERVICE_DETAILS[trigger.getAttribute('data-detail-open')];
+        if (!detail) return;
+        activeTrigger = trigger;
+        if (detailContact) detailContact.hidden = trigger.getAttribute('data-detail-open') === 'owner';
+        detailTitle.textContent = currentLang === 'en' && detail.titleEn ? detail.titleEn : detail.title;
+        renderDetail(detail);
+        if (detailShell) detailShell.scrollTop = 0;
+        detailDialog.showModal();
+        syncScrollLock();
+      });
+    });
+
+    document.querySelectorAll('.hero-frame img, .press-photo-frame img').forEach((image) => {
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-label', currentLang === 'en' ? `Enlarge photo: ${image.alt}` : `Ampliar foto: ${image.alt}`);
+      image.addEventListener('click', () => openImage(image.currentSrc || image.src, image.alt));
+      image.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openImage(image.currentSrc || image.src, image.alt);
+        }
+      });
+    });
+
+    [closeDetailBtn, backBtn].forEach((button) => {
+      if (button) button.addEventListener('click', () => detailDialog.close());
+    });
+
+    if (detailContact) {
+      detailContact.addEventListener('click', () => detailDialog.close());
+    }
+
+    if (imageCloseBtn) imageCloseBtn.addEventListener('click', () => imageDialog.close());
+
+    detailDialog.addEventListener('click', (event) => {
+      if (event.target === detailDialog) detailDialog.close();
+    });
+
+    imageDialog.addEventListener('click', (event) => {
+      if (event.target === imageDialog) imageDialog.close();
+    });
+
+    detailDialog.addEventListener('close', () => {
+      syncScrollLock();
+      if (activeTrigger && activeTrigger.isConnected) activeTrigger.focus({ preventScroll: true });
+    });
+
+    imageDialog.addEventListener('close', () => {
+      lightboxImage.removeAttribute('src');
+      if (lightboxCaption) lightboxCaption.textContent = '';
+      syncScrollLock();
     });
   }
 

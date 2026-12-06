@@ -26,11 +26,6 @@
   <meta name="twitter:description" content="Prensa, revistas, abonos transporte, Madrid City Tour, excursiones a Toledo y Segovia, recuerdos y Lotería junto al Metro Antón Martín.">
   <meta name="twitter:image" content="https://quiosco-anton-martin.netlify.app/img/quiosco-principal.jpg">
 
-  <!-- Tipografía editorial castiza y moderna -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -77,7 +72,7 @@
         <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
           <ul class="nav-list">
             <li><a href="#que-ofrecemos" class="nav-link" data-i18n="nav_services">Qué ofrecemos</a></li>
-            <li><a href="#nuestra-historia" class="nav-link" data-i18n="nav_story">En prensa</a></li>
+            <li><button type="button" class="nav-link" data-i18n="nav_story" data-detail-open="owner" aria-haspopup="dialog" aria-controls="detail-dialog">Mi quiosco</button></li>
             <li><a href="#reservas" class="nav-link" data-i18n="nav_reservations">Reservas</a></li>
             <li><a href="#horario-ubicacion" class="nav-link" data-i18n="nav_location">Ubicación</a></li>
           </ul>
@@ -119,6 +114,7 @@
           <div class="hero-actions">
             <a href="#reservas" class="btn btn-primary" data-i18n="hero_cta_primary">Reservar prensa o revista</a>
             <a href="#horario-ubicacion" class="btn btn-secondary" data-i18n="hero_cta_secondary">Cómo llegar</a>
+            <button type="button" class="btn btn-secondary" data-detail-open="kiosk" aria-haspopup="dialog" aria-controls="detail-dialog" data-i18n="hero_cta_about">Sobre el quiosco</button>
           </div>
 
           <dl class="hero-highlights">
@@ -164,7 +160,7 @@
         </header>
 
         <div class="cards-grid">
-          <article class="service-card">
+          <a href="#reservas" class="service-card" data-detail-open="press" aria-haspopup="dialog" aria-controls="detail-dialog">
             <div class="card-icon card-icon-terracotta" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
                 <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -175,44 +171,38 @@
             <p class="card-text" data-i18n="card1_text">
               Periódicos nacionales, prensa internacional y revistas especializadas. <strong>Los ejemplares vuelan</strong>: llámanos o escríbenos para reservar el tuyo y te lo guardamos sin compromiso.
             </p>
-            <a href="#reservas" class="card-link" data-preselect="Reservar periódico / revista">
-              <span data-i18n="card1_link">Reservar ejemplar</span> <span aria-hidden="true">→</span>
-            </a>
-          </article>
+            <span class="card-link"><span data-i18n="card1_link">Ver prensa y revistas</span> <span aria-hidden="true">→</span></span>
+          </a>
 
-          <article class="service-card">
+          <a href="#reservas" class="service-card" data-detail-open="tours" aria-haspopup="dialog" aria-controls="detail-dialog">
             <div class="card-icon card-icon-green" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
                 <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
                 <path d="M3 10h18M7 18l-1 3M17 18l1 3M7.5 14h.01M16.5 14h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3 class="card-title" data-i18n="card2_title">Transporte, City Tour y Excursiones</h3>
+            <h3 class="card-title" data-i18n="card2_title">Tours y Excursiones</h3>
             <p class="card-text" data-i18n="card2_text">
-              Recarga de abonos transporte y tarjeta Multi junto al Metro, además de <strong>venta oficial de billetes para Madrid City Tour y excursiones organizadas a Toledo, Segovia y alrededores</strong>.
+              Billetes para bus turístico Hop-On Hop-Off, acceso preferente al <strong>Tour Bernabéu</strong> y excursiones de día completo desde <strong>Madrid</strong> a <strong>Toledo</strong>, <strong>Segovia</strong>, <strong>Ávila</strong>, <strong>El Escorial</strong>, <strong>Aranjuez</strong> y <strong>Chinchón</strong>.
             </p>
-            <a href="#reservas" class="card-link" data-preselect="Madrid City Tour y excursiones">
-              <span data-i18n="card2_link">Consultar billetes y rutas</span> <span aria-hidden="true">→</span>
-            </a>
-          </article>
+            <span class="card-link"><span data-i18n="card2_link">Ver tours y excursiones</span> <span aria-hidden="true">→</span></span>
+          </a>
 
-          <article class="service-card">
+          <a href="#reservas" class="service-card" data-detail-open="souvenirs" aria-haspopup="dialog" aria-controls="detail-dialog">
             <div class="card-icon card-icon-terracotta" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
                 <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
                 <path d="M12 5v14M6 10h2M6 14h3M15.5 11.5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3 class="card-title" data-i18n="card3_title">Recuerdos de Madrid</h3>
+            <h3 class="card-title" data-i18n="card3_title">Souvenirs y Bebidas Frías</h3>
             <p class="card-text" data-i18n="card3_text">
-              Selección cuidada de postales bonitas e imanes de Madrid con el encanto de los barrios clásicos, ideales para llevarte un recuerdo especial o enviar a casa.
+              Imanes y recuerdos típicos de Madrid, además de agua fría y refrescos para llevar mientras paseas por el centro.
             </p>
-            <a href="#horario-ubicacion" class="card-link">
-              <span data-i18n="card3_link">Visítanos en la plaza</span> <span aria-hidden="true">→</span>
-            </a>
-          </article>
+            <span class="card-link"><span data-i18n="card3_link">Ver recuerdos y bebidas</span> <span aria-hidden="true">→</span></span>
+          </a>
 
-          <article class="service-card">
+          <a href="#reservas" class="service-card" data-detail-open="payments" aria-haspopup="dialog" aria-controls="detail-dialog">
             <div class="card-icon card-icon-green" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
                 <path d="M8 2h8l1 4H7l1-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
@@ -220,14 +210,12 @@
                 <path d="M12 11v6M9 14h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3 class="card-title" data-i18n="card4_title">Bebidas y Lotería</h3>
+            <h3 class="card-title" data-i18n="card4_title">Recargas, Pagos y Trámites</h3>
             <p class="card-text" data-i18n="card4_text">
-              Agua bien fría y refrescos para el camino mientras paseas por el centro, junto a venta de <strong>Lotería de Navidad</strong> y tus sorteos favoritos.
+              <strong>Recarga el Abono Transporte y consigue billetes de Metro y Cercanías Madrid.</strong> También puedes usar el terminal para telefonía, tarjetas prepago y otros trámites.
             </p>
-            <a href="#reservas" class="card-link" data-preselect="Lotería de Navidad">
-              <span data-i18n="card4_link">Consultar Lotería</span> <span aria-hidden="true">→</span>
-            </a>
-          </article>
+            <span class="card-link"><span data-i18n="card4_link">Ver recargas y trámites</span> <span aria-hidden="true">→</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -252,66 +240,36 @@
       </div>
     </section>
 
-    <!-- Nueva Sección: En Prensa · Nuestra Historia -->
-    <section class="section press-section" id="nuestra-historia" aria-labelledby="press-title">
+    <!-- Mi quiosco · Historia en primera persona -->
+    <section class="section press-section" id="mi-quiosco" aria-labelledby="kiosk-story-title">
       <div class="container press-grid">
         <div class="press-media">
           <figure class="press-photo-frame">
             <img
-              src="img/quiosco-plaza.jpg"
-              alt="Quiosco Plaza Antón Martín frente a los balcones clásicos de la plaza madrileña"
-              width="900"
-              height="1200"
+              src="img/quiosco-principal.jpg"
+              alt="Vista frontal del Quiosco Plaza Antón Martín"
+              width="1200"
+              height="900"
               loading="lazy"
             >
-            <figcaption class="press-photo-caption" data-i18n="press_photo_caption">
-              El quiosco en plena Plaza de Antón Martín, punto de encuentro diario del barrio.
+            <figcaption class="press-photo-caption" data-i18n="kiosk_photo_caption">
+              Mi quiosco en la Plaza de Antón Martín, cada día junto a los vecinos y quienes visitan Madrid.
             </figcaption>
           </figure>
         </div>
 
         <div class="press-content">
-          <p class="section-eyebrow" data-i18n="press_eyebrow">En prensa · Nuestra historia</p>
-          <h2 id="press-title" class="section-title" data-i18n="press_title">
-            Severina y el espíritu del quiosco de barrio
+          <p class="section-eyebrow" data-i18n="kiosk_story_eyebrow">Mi quiosco</p>
+          <h2 id="kiosk-story-title" class="section-title" data-i18n="kiosk_story_title">
+            ¿Quién lleva este quiosco?
           </h2>
-
-          <blockquote class="press-quote">
-            <p data-i18n="press_quote_text">
-              “Hay algunos clientes que ya son familia. Nos queremos mucho. Hay un trato maravilloso y eso hace muy amena la tarea. Intentaré que el papel siga.”
-            </p>
-            <footer class="press-quote-author" data-i18n="press_quote_author">
-              — Severina Alves Da Silva, quiosquera en Plaza de Antón Martín (Artículo 14, junio de 2026).
-            </footer>
-          </blockquote>
-
-          <p class="press-story" data-i18n="press_story">
-            Durante siete años al frente del quiosco, Severina ha mantenido viva la tradición del trato cercano en el corazón de Madrid: atendiendo con nombre propio a los vecinos de toda la vida y guiando cada día a viajeros de todo el mundo con su periódico, su abono transporte, un recuerdo o su excursión por la ciudad.
+          <p class="press-story" data-i18n="kiosk_story_p1">
+            Soy Severina y cada día abro este quiosco en la Plaza de Antón Martín. Hay clientes que ya son familia. Me encanta saludar a los vecinos de toda la vida y atenderlos con la cercanía de siempre.
           </p>
-
-          <div class="press-links-grid">
-            <a
-              href="https://www.articulo14.es/economia/severina-alves-quiosquera-hay-clientes-que-ya-son-familia-20260601.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="press-card-link"
-            >
-              <span class="press-outlet">Artículo 14 · 2026</span>
-              <span class="press-headline" data-i18n="press_art14_title">Severina Alves, quiosquera: 'Hay clientes que ya son familia'</span>
-              <span class="press-cta" data-i18n="press_read_more">Leer reportaje completo <span aria-hidden="true">↗</span></span>
-            </a>
-
-            <a
-              href="https://www.20minutos.es/nacional/los-quioscos-prensa-se-reinventan-para-no-cerrar-periodicos-vendo-muy-poco-aunque-sigue-habiendo-una-clientela-fija-lectores_6943009_0.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="press-card-link"
-            >
-              <span class="press-outlet">20minutos</span>
-              <span class="press-headline" data-i18n="press_20m_title">Los quioscos de prensa se reinventan para no cerrar</span>
-              <span class="press-cta" data-i18n="press_read_more">Leer reportaje completo <span aria-hidden="true">↗</span></span>
-            </a>
-          </div>
+          <p class="press-story" data-i18n="kiosk_story_p2">
+            También disfruto ayudando a quienes visitan Madrid: les echo una mano para orientarse, encontrar lo que necesitan o descubrir la ciudad.
+          </p>
+          <button type="button" class="btn btn-secondary" data-detail-open="owner" aria-haspopup="dialog" aria-controls="detail-dialog" data-i18n="kiosk_story_cta">Conoce mi historia</button>
         </div>
       </div>
     </section>
@@ -368,28 +326,17 @@
               </ul>
             </div>
 
-            <!-- Contenedor preparado para el mapa de Google Maps de Plaza de Antón Martín -->
             <div class="map-card">
               <div class="map-header">
-                <h3 class="map-title" data-i18n="map_title">Mapa de ubicación</h3>
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Ant%C3%B3n+Mart%C3%ADn,+28012+Madrid"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="map-external-link"
-                  data-i18n="map_external"
-                >
-                  Abrir en Google Maps <span aria-hidden="true">↗</span>
-                </a>
+                <h3 class="map-title" data-i18n="map_title">Cómo llegar</h3>
               </div>
-              <div class="map-container" id="mapa-anton-martin">
-                <iframe
-                  title="Mapa de ubicación de Quiosco Plaza Antón Martín en Madrid"
-                  src="https://www.google.com/maps?q=Plaza+de+Ant%C3%B3n+Mart%C3%ADn,+28012+Madrid&output=embed"
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                  allowfullscreen
-                ></iframe>
+              <div class="directions-card" id="mapa-anton-martin">
+                <span class="directions-badge" aria-hidden="true">M</span>
+                <div>
+                  <p class="directions-title" data-i18n="directions_title">Metro Antón Martín · Línea 1</p>
+                  <p class="directions-text" data-i18n="directions_text">Estamos en la Plaza de Antón Martín, a pie de calle junto a la salida del Metro.</p>
+                  <p class="directions-address">Plaza de Antón Martín, s/n · 28012 Madrid</p>
+                </div>
               </div>
             </div>
           </div>
@@ -449,7 +396,7 @@
                   <select id="motivo" name="motivo" required>
                     <option value="Reservar periódico / revista" data-i18n="opt_press">Reservar periódico / revista</option>
                     <option value="Madrid City Tour y excursiones" data-i18n="opt_tours">Madrid City Tour y excursiones (Toledo, Segovia...)</option>
-                    <option value="Lotería de Navidad" data-i18n="opt_lottery">Lotería de Navidad</option>
+                    <option value="Lotería" data-i18n="opt_lottery">Lotería</option>
                     <option value="Consulta general" data-i18n="opt_general">Consulta general</option>
                   </select>
                 </div>
@@ -484,6 +431,33 @@
       </div>
     </section>
   </main>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="detail-shell">
+      <header class="detail-header">
+        <div>
+          <p class="detail-eyebrow">Quiosco Plaza Antón Martín · Madrid</p>
+          <h2 class="detail-title" id="detail-title"></h2>
+        </div>
+        <button type="button" class="detail-close btn btn-secondary" id="detail-close" data-i18n="detail_close">Cerrar</button>
+      </header>
+      <div class="detail-content" id="detail-content"></div>
+      <footer class="detail-actions">
+        <button type="button" class="btn btn-secondary" id="detail-back" data-i18n="detail_back">Volver a la página</button>
+        <a href="#reservas" class="btn btn-primary" id="detail-contact" data-preselect="Consulta general" data-i18n="detail_contact">Consultar este servicio</a>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog class="image-dialog" id="image-dialog" aria-label="Imagen ampliada">
+    <div class="image-lightbox-shell">
+      <button type="button" class="lightbox-close" id="image-close" aria-label="Cerrar foto">×</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+  </dialog>
 
   <!-- Footer -->
   <footer class="site-footer">
