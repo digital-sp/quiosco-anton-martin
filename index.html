@@ -351,16 +351,16 @@
 
               <form
                 name="reservas-quiosco"
+                action="https://formsubmit.co/seve54dasilva@gmail.com"
                 method="POST"
-                data-netlify="true"
-                netlify-honeypot="bot-field"
                 class="contact-form"
                 id="reservation-form"
-                novalidate
               >
-                <input type="hidden" name="form-name" value="reservas-quiosco">
+                <input type="hidden" name="_subject" value="Nueva reserva o consulta - Quiosco Plaza Antón Martín">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="https://digital-sp.github.io/quiosco-anton-martin/?enviado=1#reservas">
                 <p class="hidden-honeypot" aria-hidden="true">
-                  <label>No rellenar este campo si eres humano: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                  <label>No rellenar este campo si eres humano: <input name="_honey" tabindex="-1" autocomplete="off"></label>
                 </p>
 
                 <div class="form-group">
@@ -368,7 +368,7 @@
                   <input
                     type="text"
                     id="nombre"
-                    name="nombre"
+                    name="Nombre"
                     placeholder="Tu nombre"
                     data-i18n-placeholder="form_name_placeholder"
                     autocomplete="name"
@@ -382,7 +382,7 @@
                   <input
                     type="text"
                     id="contacto"
-                    name="contacto"
+                    name="Contacto"
                     placeholder="Ej: 600 123 456 o tu@email.com"
                     data-i18n-placeholder="form_contact_placeholder"
                     autocomplete="email"
@@ -393,7 +393,7 @@
 
                 <div class="form-group">
                   <label for="motivo"><span data-i18n="form_reason_label">Motivo</span> <span class="required-mark" aria-hidden="true">*</span></label>
-                  <select id="motivo" name="motivo" required>
+                  <select id="motivo" name="Servicio" required>
                     <option value="Reservar periódico / revista" data-i18n="opt_press">Reservar periódico / revista</option>
                     <option value="Madrid City Tour y excursiones" data-i18n="opt_tours">Madrid City Tour y excursiones (Toledo, Segovia...)</option>
                     <option value="Lotería" data-i18n="opt_lottery">Lotería</option>
@@ -405,7 +405,7 @@
                   <label for="mensaje"><span data-i18n="form_message_label">Mensaje</span> <span class="required-mark" aria-hidden="true">*</span></label>
                   <textarea
                     id="mensaje"
-                    name="mensaje"
+                    name="Mensaje"
                     rows="4"
                     placeholder="Ej: Guárdame el periódico de mañana o la revista..."
                     data-i18n-placeholder="form_message_placeholder"

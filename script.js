@@ -1,5 +1,5 @@
 /**
- * Quiosco Plaza Antón Martín — Interactividad, i18n (ES | EN) y envío Netlify AJAX
+ * Quiosco Plaza Antón Martín — Interactividad, i18n (ES | EN) y envío nativo a FormSubmit
  */
 
 (function () {
@@ -110,17 +110,13 @@
       form_message_label: 'Mensaje',
       form_message_placeholder: 'Ej: Guárdame el periódico de mañana o la revista...',
       form_submit: 'Enviar reserva o consulta',
-      form_sending: 'Enviando...',
       form_note:
         'Si necesitas respuesta inmediata para el mismo día, llámanos directamente al <a href="tel:+34918684752">91 868 4752</a>.',
 
       err_name: 'Por favor, indícanos tu nombre.',
       err_contact: 'Introduce un teléfono o email para poder confirmarte.',
       err_message: 'Cuéntanos qué periódico, revista o consulta necesitas.',
-      form_success_prod:
-        '¡Consulta enviada! En Quiosco Plaza Antón Martín te responderemos lo antes posible.',
-      form_error:
-        'No se pudo enviar automáticamente. Hemos intentado abrir tu correo con el mensaje preparado; pulsa «Enviar» para completar el envío. Si no se abre, escribe a seve54dasilva@gmail.com o llámanos al 91 868 4752.',
+      form_success_prod: '¡Consulta enviada! Te responderemos lo antes posible.',
 
       status_open: 'Abierto ahora · Hoy de',
       status_closed: 'Cerrado ahora · Hoy de',
@@ -239,17 +235,13 @@
       form_message_label: 'Message',
       form_message_placeholder: 'e.g. Please hold tomorrow’s paper or this magazine...',
       form_submit: 'Send request or message',
-      form_sending: 'Sending...',
       form_note:
         'If you need an immediate response for today, please call us directly on <a href="tel:+34918684752">91 868 4752</a>.',
 
       err_name: 'Please enter your name.',
       err_contact: 'Please provide a phone number or email so we can confirm.',
       err_message: 'Tell us which newspaper, magazine, ticket, or question you have.',
-      form_success_prod:
-        'Your message has been sent. Quiosco Plaza Antón Martín will reply as soon as possible.',
-      form_error:
-        'The form could not send automatically. Your email app should open with the message ready; press “Send” to complete it. If it does not open, email seve54dasilva@gmail.com or call 91 868 4752.',
+      form_success_prod: 'Your enquiry has been sent. We will reply as soon as possible.',
 
       status_open: 'Open now · Today',
       status_closed: 'Closed now · Today',
@@ -414,6 +406,7 @@
     initHeaderScroll();
     initMobileMenu();
     initLanguageSwitcher();
+    initReservationConfirmation();
     initKioskStatus();
     initCardPreselect();
     initDetailViews();
@@ -854,7 +847,7 @@
   }
 
   /**
-   * Validación accesible y envío AJAX a FormSubmit sin salir de la web.
+   * Validación accesible antes del envío nativo a FormSubmit.
    */
   function initReservationForm() {
     const form = document.getElementById('reservation-form');
@@ -862,9 +855,7 @@
 
     const nombreInput = document.getElementById('nombre');
     const contactoInput = document.getElementById('contacto');
-    const motivoInput = document.getElementById('motivo');
     const mensajeInput = document.getElementById('mensaje');
-    const submitBtn = document.getElementById('submit-btn');
     const feedbackBox = document.getElementById('form-feedback');
 
     const fields = [
@@ -899,19 +890,7 @@
       });
     });
 
-    const showFeedback = (type, key) => {
-      if (!feedbackBox) return;
-      const t = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
-      feedbackBox.hidden = false;
-      feedbackBox.setAttribute('data-feedback-key', key);
-      feedbackBox.className = `form-feedback ${type === 'success' ? 'is-success' : 'is-error'}`;
-      feedbackBox.textContent = t[key] || '';
-    };
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      const t = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
-
+    form.addEventListener('submit', (event) => {
       if (feedbackBox) {
         feedbackBox.hidden = true;
       }
@@ -928,60 +907,36 @@
       });
 
       if (firstInvalidInput) {
+        event.preventDefault();
         firstInvalidInput.focus();
         return;
       }
 
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = t.form_sending;
-      }
-
-      const mailtoSubject = 'Nueva reserva o consulta - Quiosco Plaza Antón Martín';
-      const serviceLabel = motivoInput.options[motivoInput.selectedIndex]?.textContent.trim() || motivoInput.value;
-      const mailtoBody = [
-        `${t.form_name_label}: ${nombreInput.value.trim()}`,
-        `${t.form_contact_label}: ${contactoInput.value.trim()}`,
-        `${t.form_reason_label}: ${serviceLabel}`,
-        `${t.form_message_label}:`,
-        mensajeInput.value.trim()
-      ].join('\n\n');
-      const mailtoUrl = `mailto:seve54dasilva@gmail.com?subject=${encodeURIComponent(mailtoSubject)}&body=${encodeURIComponent(mailtoBody)}`;
-
-      const formData = new FormData(form);
-      formData.set('nombre', nombreInput.value.trim());
-      formData.set('contacto', contactoInput.value.trim());
-      formData.set('mensaje', mensajeInput.value.trim());
-      formData.set('_subject', mailtoSubject);
-      formData.set('_template', 'table');
-
-      try {
-        const response = await fetch('https://formsubmit.co/ajax/seve54dasilva@gmail.com', {
-          method: 'POST',
-          body: formData,
-          headers: { Accept: 'application/json' }
-        });
-
-        if (!response.ok) {
-          throw new Error('FormSubmit submission error');
-        }
-
-        showFeedback('success', 'form_success_prod');
-        form.reset();
-      } catch (_err) {
-        showFeedback('error', 'form_error');
-        try {
-          window.location.href = mailtoUrl;
-        } catch (_mailtoErr) {
-          // El aviso conserva el correo y el teléfono como alternativas manuales.
-        }
-      } finally {
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.textContent = (TRANSLATIONS[currentLang] || TRANSLATIONS.es).form_submit;
-        }
-      }
     });
+  }
+
+  /**
+   * Muestra confirmación al volver desde FormSubmit y limpia el parámetro de la URL.
+   */
+  function initReservationConfirmation() {
+    const url = new URL(window.location.href);
+    if (url.searchParams.get('enviado') !== '1') return;
+
+    const feedbackBox = document.getElementById('form-feedback');
+    if (feedbackBox) {
+      const t = TRANSLATIONS[currentLang] || TRANSLATIONS.es;
+      feedbackBox.hidden = false;
+      feedbackBox.setAttribute('data-feedback-key', 'form_success_prod');
+      feedbackBox.className = 'form-feedback is-success';
+      feedbackBox.textContent = t.form_success_prod;
+    }
+
+    url.searchParams.delete('enviado');
+    window.history.replaceState(
+      window.history.state,
+      '',
+      `${url.pathname}${url.search}${url.hash}`
+    );
   }
 
   /**
