@@ -120,7 +120,7 @@
       form_success_prod:
         '¡Consulta enviada! En Quiosco Plaza Antón Martín te responderemos lo antes posible.',
       form_error:
-        'No se pudo enviar el formulario en este momento. Por favor, llámanos directamente al 91 868 4752.',
+        'No se pudo enviar automáticamente. Hemos intentado abrir tu correo con el mensaje preparado; pulsa «Enviar» para completar el envío. Si no se abre, escribe a seve54dasilva@gmail.com o llámanos al 91 868 4752.',
 
       status_open: 'Abierto ahora · Hoy de',
       status_closed: 'Cerrado ahora · Hoy de',
@@ -249,7 +249,7 @@
       form_success_prod:
         'Your message has been sent. Quiosco Plaza Antón Martín will reply as soon as possible.',
       form_error:
-        'Could not send the form right now. Please call us directly on 91 868 4752.',
+        'The form could not send automatically. Your email app should open with the message ready; press “Send” to complete it. If it does not open, email seve54dasilva@gmail.com or call 91 868 4752.',
 
       status_open: 'Open now · Today',
       status_closed: 'Closed now · Today',
@@ -937,21 +937,29 @@
         submitBtn.textContent = t.form_sending;
       }
 
+      const mailtoSubject = 'Nueva reserva o consulta - Quiosco Plaza Antón Martín';
+      const serviceLabel = motivoInput.options[motivoInput.selectedIndex]?.textContent.trim() || motivoInput.value;
+      const mailtoBody = [
+        `${t.form_name_label}: ${nombreInput.value.trim()}`,
+        `${t.form_contact_label}: ${contactoInput.value.trim()}`,
+        `${t.form_reason_label}: ${serviceLabel}`,
+        `${t.form_message_label}:`,
+        mensajeInput.value.trim()
+      ].join('\n\n');
+      const mailtoUrl = `mailto:seve54dasilva@gmail.com?subject=${encodeURIComponent(mailtoSubject)}&body=${encodeURIComponent(mailtoBody)}`;
+
+      const formData = new FormData(form);
+      formData.set('nombre', nombreInput.value.trim());
+      formData.set('contacto', contactoInput.value.trim());
+      formData.set('mensaje', mensajeInput.value.trim());
+      formData.set('_subject', mailtoSubject);
+      formData.set('_template', 'table');
+
       try {
         const response = await fetch('https://formsubmit.co/ajax/seve54dasilva@gmail.com', {
           method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Accept: 'application/json'
-          },
-          body: JSON.stringify({
-            nombre: nombreInput.value.trim(),
-            contacto: contactoInput.value.trim(),
-            servicio: motivoInput.value,
-            mensaje: mensajeInput.value.trim(),
-            _subject: 'Nueva reserva o consulta - Quiosco Plaza Antón Martín',
-            _template: 'table'
-          })
+          body: formData,
+          headers: { Accept: 'application/json' }
         });
 
         if (!response.ok) {
@@ -962,6 +970,11 @@
         form.reset();
       } catch (_err) {
         showFeedback('error', 'form_error');
+        try {
+          window.location.href = mailtoUrl;
+        } catch (_mailtoErr) {
+          // El aviso conserva el correo y el teléfono como alternativas manuales.
+        }
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
