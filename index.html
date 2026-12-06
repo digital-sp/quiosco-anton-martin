@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiosco Plaza Antón Martín | Prensa, Revistas, City Tour y Recuerdos en Madrid</title>
+  <meta name="description" content="Tu quiosco de siempre en el corazón de Antón Martín (28012 Madrid). Prensa nacional e internacional, revistas, recarga de abonos, Madrid City Tour, excursiones a Toledo y Segovia, recuerdos y Lotería.">
+  <meta name="theme-color" content="#2F5241">
+
+  <!-- Favicon limpio acorde al quiosco -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F5241'/%3E%3Cpath d='M12 24L32 13L52 24' fill='%23C65D3B'/%3E%3Crect x='15' y='24' width='34' height='27' rx='3' fill='%23FAF7F2'/%3E%3Crect x='20' y='29' width='24' height='6' rx='2' fill='%23C65D3B'/%3E%3Crect x='20' y='39' width='16' height='4' rx='2' fill='%232F5241'/%3E%3C/svg%3E">
+
+  <!-- Open Graph / Vista previa en WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quiosco Plaza Antón Martín">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Quiosco Plaza Antón Martín | Prensa, Revistas, City Tour y Recuerdos en Madrid">
+  <meta property="og:description" content="Tu quiosco de siempre junto al Metro Antón Martín (Madrid). Prensa nacional e internacional, revistas, abonos transporte, Madrid City Tour, excursiones a Toledo y Segovia, recuerdos y Lotería.">
+  <meta property="og:url" content="https://quiosco-anton-martin.netlify.app/">
+  <meta property="og:image" content="https://quiosco-anton-martin.netlify.app/img/quiosco-principal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Fachada del Quiosco Plaza Antón Martín en el centro de Madrid">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quiosco Plaza Antón Martín | Centro de Madrid">
+  <meta name="twitter:description" content="Prensa, revistas, abonos transporte, Madrid City Tour, excursiones a Toledo y Segovia, recuerdos y Lotería junto al Metro Antón Martín.">
+  <meta name="twitter:image" content="https://quiosco-anton-martin.netlify.app/img/quiosco-principal.jpg">
+
+  <!-- Tipografía editorial castiza y moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal" data-i18n="skip_link">Saltar al contenido principal</a>
+
+  <!-- Header fijo -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Quiosco Plaza Antón Martín - Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 12L16 5L27 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M7 12V26H25V12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11 17H21M11 21H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Quiosco Plaza Antón Martín</span>
+          <span class="brand-sub" data-i18n="brand_sub">Centro · 28012 Madrid</span>
+        </span>
+      </a>
+
+      <div class="header-controls">
+        <!-- Selector rápido ES | EN -->
+        <div class="lang-switcher" role="group" aria-label="Selector de idioma / Language selector">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li><a href="#que-ofrecemos" class="nav-link" data-i18n="nav_services">Qué ofrecemos</a></li>
+            <li><a href="#nuestra-historia" class="nav-link" data-i18n="nav_story">En prensa</a></li>
+            <li><a href="#reservas" class="nav-link" data-i18n="nav_reservations">Reservas</a></li>
+            <li><a href="#horario-ubicacion" class="nav-link" data-i18n="nav_location">Ubicación</a></li>
+          </ul>
+          <a href="tel:+34918684752" class="btn btn-header-call">
+            <svg class="icon-inline" viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span data-i18n="nav_call">Llamar: 91 868 4752</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Sección Hero (Portada) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta">
+            <span class="hero-pill">
+              <span class="metro-badge" aria-hidden="true">M</span>
+              <span data-i18n="hero_metro">Metro Antón Martín (Línea 1)</span>
+            </span>
+            <span class="status-pill" id="kiosk-status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="status-text">Abierto hoy de 08:00 a 19:00</span>
+            </span>
+          </div>
+
+          <h1 id="hero-title" class="hero-title" data-i18n="hero_title">
+            Tu quiosco de siempre en el corazón de Antón Martín
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Prensa nacional e internacional, revistas, recarga de abonos, Madrid City Tour, excursiones a Toledo y Segovia y recuerdos de Madrid justo a la salida del Metro.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#reservas" class="btn btn-primary" data-i18n="hero_cta_primary">Reservar prensa o revista</a>
+            <a href="#horario-ubicacion" class="btn btn-secondary" data-i18n="hero_cta_secondary">Cómo llegar</a>
+          </div>
+
+          <dl class="hero-highlights">
+            <div class="highlight-item">
+              <dt data-i18n="hero_hours_label">Horario amplio</dt>
+              <dd data-i18n="hero_hours_value">L–S 08:00–19:00 · D 08:00–15:00</dd>
+            </div>
+            <div class="highlight-item">
+              <dt data-i18n="hero_phone_label">Encargos directos</dt>
+              <dd><a href="tel:+34918684752">91 868 4752</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img
+              id="hero-photo"
+              src="img/quiosco-principal.jpg"
+              alt="Fachada del Quiosco Plaza Antón Martín con revistas, prensa, postales, bebidas frías y billetes de Madrid City Tour"
+              width="1200"
+              height="900"
+              loading="eager"
+            >
+            <figcaption class="hero-caption">
+              <span class="caption-badge" data-i18n="hero_caption_badge">Desde siempre en el barrio</span>
+              <span class="caption-place">Plaza de Antón Martín, s/n · 28012 Madrid</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Qué encontrarás en el quiosco -->
+    <section class="section services-section" id="que-ofrecemos" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" data-i18n="services_eyebrow">Servicios y productos del barrio</p>
+          <h2 id="services-title" class="section-title" data-i18n="services_title">Qué encontrarás en el quiosco</h2>
+          <p class="section-lead" data-i18n="services_lead">
+            Desde la prensa de primera hora hasta billetes oficiales de Madrid City Tour, excursiones a Toledo y Segovia, recarga de abonos o ese recuerdo especial de Madrid.
+          </p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="service-card">
+            <div class="card-icon card-icon-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card1_title">Prensa y Revistas</h3>
+            <p class="card-text" data-i18n="card1_text">
+              Periódicos nacionales, prensa internacional y revistas especializadas. <strong>Los ejemplares vuelan</strong>: llámanos o escríbenos para reservar el tuyo y te lo guardamos sin compromiso.
+            </p>
+            <a href="#reservas" class="card-link" data-preselect="Reservar periódico / revista">
+              <span data-i18n="card1_link">Reservar ejemplar</span> <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon card-icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                <rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M3 10h18M7 18l-1 3M17 18l1 3M7.5 14h.01M16.5 14h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card2_title">Transporte, City Tour y Excursiones</h3>
+            <p class="card-text" data-i18n="card2_text">
+              Recarga de abonos transporte y tarjeta Multi junto al Metro, además de <strong>venta oficial de billetes para Madrid City Tour y excursiones organizadas a Toledo, Segovia y alrededores</strong>.
+            </p>
+            <a href="#reservas" class="card-link" data-preselect="Madrid City Tour y excursiones">
+              <span data-i18n="card2_link">Consultar billetes y rutas</span> <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon card-icon-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                <rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M12 5v14M6 10h2M6 14h3M15.5 11.5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card3_title">Recuerdos de Madrid</h3>
+            <p class="card-text" data-i18n="card3_text">
+              Selección cuidada de postales bonitas e imanes de Madrid con el encanto de los barrios clásicos, ideales para llevarte un recuerdo especial o enviar a casa.
+            </p>
+            <a href="#horario-ubicacion" class="card-link">
+              <span data-i18n="card3_link">Visítanos en la plaza</span> <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon card-icon-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                <path d="M8 2h8l1 4H7l1-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M7 6v14a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M12 11v6M9 14h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="card4_title">Bebidas y Lotería</h3>
+            <p class="card-text" data-i18n="card4_text">
+              Agua bien fría y refrescos para el camino mientras paseas por el centro, junto a venta de <strong>Lotería de Navidad</strong> y tus sorteos favoritos.
+            </p>
+            <a href="#reservas" class="card-link" data-preselect="Lotería de Navidad">
+              <span data-i18n="card4_link">Consultar Lotería</span> <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner destacado de Reservas -->
+    <section class="banner-section" aria-label="Reserva de prensa y revistas">
+      <div class="container">
+        <div class="reserve-banner">
+          <div class="banner-copy">
+            <span class="banner-eyebrow" data-i18n="banner_eyebrow">Servicio de reserva personalizada</span>
+            <p class="banner-text" data-i18n="banner_text">
+              ¿Buscas una revista concreta o quieres asegurar tu periódico? Llámanos al
+              <a href="tel:+34918684752" class="banner-phone-link">91 868 4752</a>
+              o déjanos tu encargo y te lo guardamos.
+            </p>
+          </div>
+          <div class="banner-actions">
+            <a href="tel:+34918684752" class="btn btn-banner-light" data-i18n="banner_call">Llamar: 91 868 4752</a>
+            <a href="#reservas" class="btn btn-banner-outline" data-i18n="banner_online">Dejar encargo online</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nueva Sección: En Prensa · Nuestra Historia -->
+    <section class="section press-section" id="nuestra-historia" aria-labelledby="press-title">
+      <div class="container press-grid">
+        <div class="press-media">
+          <figure class="press-photo-frame">
+            <img
+              src="img/quiosco-plaza.jpg"
+              alt="Quiosco Plaza Antón Martín frente a los balcones clásicos de la plaza madrileña"
+              width="900"
+              height="1200"
+              loading="lazy"
+            >
+            <figcaption class="press-photo-caption" data-i18n="press_photo_caption">
+              El quiosco en plena Plaza de Antón Martín, punto de encuentro diario del barrio.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="press-content">
+          <p class="section-eyebrow" data-i18n="press_eyebrow">En prensa · Nuestra historia</p>
+          <h2 id="press-title" class="section-title" data-i18n="press_title">
+            Severina y el espíritu del quiosco de barrio
+          </h2>
+
+          <blockquote class="press-quote">
+            <p data-i18n="press_quote_text">
+              “Hay algunos clientes que ya son familia. Nos queremos mucho. Hay un trato maravilloso y eso hace muy amena la tarea. Intentaré que el papel siga.”
+            </p>
+            <footer class="press-quote-author" data-i18n="press_quote_author">
+              — Severina Alves Da Silva, quiosquera en Plaza de Antón Martín (Artículo 14, junio de 2026).
+            </footer>
+          </blockquote>
+
+          <p class="press-story" data-i18n="press_story">
+            Durante siete años al frente del quiosco, Severina ha mantenido viva la tradición del trato cercano en el corazón de Madrid: atendiendo con nombre propio a los vecinos de toda la vida y guiando cada día a viajeros de todo el mundo con su periódico, su abono transporte, un recuerdo o su excursión por la ciudad.
+          </p>
+
+          <div class="press-links-grid">
+            <a
+              href="https://www.articulo14.es/economia/severina-alves-quiosquera-hay-clientes-que-ya-son-familia-20260601.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="press-card-link"
+            >
+              <span class="press-outlet">Artículo 14 · 2026</span>
+              <span class="press-headline" data-i18n="press_art14_title">Severina Alves, quiosquera: 'Hay clientes que ya son familia'</span>
+              <span class="press-cta" data-i18n="press_read_more">Leer reportaje completo <span aria-hidden="true">↗</span></span>
+            </a>
+
+            <a
+              href="https://www.20minutos.es/nacional/los-quioscos-prensa-se-reinventan-para-no-cerrar-periodicos-vendo-muy-poco-aunque-sigue-habiendo-una-clientela-fija-lectores_6943009_0.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="press-card-link"
+            >
+              <span class="press-outlet">20minutos</span>
+              <span class="press-headline" data-i18n="press_20m_title">Los quioscos de prensa se reinventan para no cerrar</span>
+              <span class="press-cta" data-i18n="press_read_more">Leer reportaje completo <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Horario, Ubicación y Contacto -->
+    <section class="section contact-section" id="horario-ubicacion" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow" data-i18n="contact_eyebrow">Encuéntranos y reserva</p>
+          <h2 id="contact-title" class="section-title" data-i18n="contact_title">Horario, Ubicación y Contacto</h2>
+          <p class="section-lead" data-i18n="contact_lead">
+            Te atendemos cada mañana en la Plaza de Antón Martín, a pie de calle junto a la salida del Metro.
+          </p>
+        </header>
+
+        <div class="two-col-grid">
+          <!-- Columna izquierda: Dirección, horario, contacto y mapa -->
+          <div class="info-column">
+            <div class="info-card">
+              <h3 class="info-card-title" data-i18n="info_where_title">Dónde estamos</h3>
+              <address class="address-block">
+                <p class="address-main" data-i18n="info_address">
+                  <strong>Quiosco Plaza Antón Martín</strong><br>
+                  Plaza de Antón Martín, s/n<br>
+                  (junto a la boca de Metro Antón Martín, Línea 1)<br>
+                  Centro, 28012 Madrid
+                </p>
+              </address>
+
+              <h4 class="sub-heading" data-i18n="info_hours_heading">Horario de apertura</h4>
+              <table class="schedule-table" aria-label="Horario del quiosco">
+                <tbody>
+                  <tr>
+                    <th scope="row" data-i18n="schedule_mon_sat">Lunes a sábado</th>
+                    <td>08:00 – 19:00</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" data-i18n="schedule_sun">Domingos</th>
+                    <td>08:00 – 15:00</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <h4 class="sub-heading" data-i18n="info_direct_heading">Contacto directo</h4>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label" data-i18n="info_phone_label">Teléfono fijo:</span>
+                  <a href="tel:+34918684752" class="contact-value contact-phone">91 868 4752</a>
+                </li>
+                <li>
+                  <span class="contact-label" data-i18n="info_email_label">Correo electrónico:</span>
+                  <a href="mailto:seve54dasilva@gmail.com" class="contact-value">seve54dasilva@gmail.com</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Contenedor preparado para el mapa de Google Maps de Plaza de Antón Martín -->
+            <div class="map-card">
+              <div class="map-header">
+                <h3 class="map-title" data-i18n="map_title">Mapa de ubicación</h3>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Plaza+de+Ant%C3%B3n+Mart%C3%ADn,+28012+Madrid"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="map-external-link"
+                  data-i18n="map_external"
+                >
+                  Abrir en Google Maps <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <div class="map-container" id="mapa-anton-martin">
+                <iframe
+                  title="Mapa de ubicación de Quiosco Plaza Antón Martín en Madrid"
+                  src="https://www.google.com/maps?q=Plaza+de+Ant%C3%B3n+Mart%C3%ADn,+28012+Madrid&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Formulario de Reserva y Contacto -->
+          <div class="form-column" id="reservas">
+            <div class="form-card">
+              <h3 class="form-card-title" data-i18n="form_title">Reserva tu ejemplar o escríbenos</h3>
+              <p class="form-card-intro" data-i18n="form_intro">
+                Dinos qué periódico, revista, billete o consulta necesitas. Te responderemos lo antes posible para confirmarte que lo tenemos apartado.
+              </p>
+
+              <form
+                name="reservas-quiosco"
+                method="POST"
+                data-netlify="true"
+                netlify-honeypot="bot-field"
+                class="contact-form"
+                id="reservation-form"
+                novalidate
+              >
+                <input type="hidden" name="form-name" value="reservas-quiosco">
+                <p class="hidden-honeypot" aria-hidden="true">
+                  <label>No rellenar este campo si eres humano: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                </p>
+
+                <div class="form-group">
+                  <label for="nombre"><span data-i18n="form_name_label">Nombre</span> <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Tu nombre"
+                    data-i18n-placeholder="form_name_placeholder"
+                    autocomplete="name"
+                    required
+                  >
+                  <span class="field-error" id="error-nombre" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contacto"><span data-i18n="form_contact_label">Teléfono o Email</span> <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contacto"
+                    name="contacto"
+                    placeholder="Ej: 600 123 456 o tu@email.com"
+                    data-i18n-placeholder="form_contact_placeholder"
+                    autocomplete="email"
+                    required
+                  >
+                  <span class="field-error" id="error-contacto" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="motivo"><span data-i18n="form_reason_label">Motivo</span> <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="motivo" name="motivo" required>
+                    <option value="Reservar periódico / revista" data-i18n="opt_press">Reservar periódico / revista</option>
+                    <option value="Madrid City Tour y excursiones" data-i18n="opt_tours">Madrid City Tour y excursiones (Toledo, Segovia...)</option>
+                    <option value="Lotería de Navidad" data-i18n="opt_lottery">Lotería de Navidad</option>
+                    <option value="Consulta general" data-i18n="opt_general">Consulta general</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="mensaje"><span data-i18n="form_message_label">Mensaje</span> <span class="required-mark" aria-hidden="true">*</span></label>
+                  <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="4"
+                    placeholder="Ej: Guárdame el periódico de mañana o la revista..."
+                    data-i18n-placeholder="form_message_placeholder"
+                    required
+                  ></textarea>
+                  <span class="field-error" id="error-mensaje" aria-live="polite"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit" id="submit-btn" data-i18n="form_submit">
+                  Enviar reserva o consulta
+                </button>
+
+                <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+
+                <p class="form-note" data-i18n="form_note">
+                  Si necesitas respuesta inmediata para el mismo día, llámanos directamente al
+                  <a href="tel:+34918684752">91 868 4752</a>.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Quiosco Plaza Antón Martín</p>
+        <p class="footer-text" data-i18n="footer_summary">
+          Prensa, revistas, abonos transporte, Madrid City Tour y excursiones, recuerdos de Madrid y Lotería en el corazón del barrio.
+        </p>
+      </div>
+
+      <div class="footer-contact">
+        <p class="footer-heading" data-i18n="footer_contact_heading">Contacto y Dirección</p>
+        <p class="footer-text" data-i18n="footer_address">
+          Plaza de Antón Martín, s/n (junto al Metro)<br>
+          Centro, 28012 Madrid
+        </p>
+        <p class="footer-text">
+          <span data-i18n="footer_tel_prefix">Tel:</span> <a href="tel:+34918684752">91 868 4752</a><br>
+          Email: <a href="mailto:seve54dasilva@gmail.com">seve54dasilva@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="footer-schedule">
+        <p class="footer-heading" data-i18n="footer_hours_heading">Horario</p>
+        <p class="footer-text" data-i18n="footer_hours_text">
+          Lunes a sábado: 08:00 – 19:00<br>
+          Domingos: 08:00 – 15:00
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">
+        © <span id="current-year">2026</span> Quiosco Plaza Antón Martín · 28012 Madrid
+      </p>
+      <details class="legal-notice">
+        <summary data-i18n="legal_summary">Aviso legal y privacidad</summary>
+        <p data-i18n="legal_text">
+          Página informativa oficial de Quiosco Plaza Antón Martín (Plaza de Antón Martín, s/n, Centro, 28012 Madrid; contacto: seve54dasilva@gmail.com / 91 868 4752). Los datos enviados mediante el formulario de reservas se utilizan únicamente para responder a tu encargo o consulta y no se ceden a terceros.
+        </p>
+      </details>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
